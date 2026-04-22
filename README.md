@@ -27,6 +27,8 @@ uv add \
 ## 3. Create environment file
 
 Create a `.env` file in the root directory and add the following variables:
+Get Gemini API key from Google AI Studio and your LiveKit credentials at cloud.livekit.io.
+
 
 ```env
 LIVEKIT_API_KEY=<your API Key>
