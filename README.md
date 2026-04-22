@@ -79,9 +79,3 @@ https://cloud.livekit.io/projects/p_2wiv8kyc1e9/agents/console?agentName=my-agen
 
 Then enter your agent name to view real-time analytics.
 
-```
-
-If you want, I can also:
-- :contentReference[oaicite:0]{index=0}
-- or :contentReference[oaicite:1]{index=1} 👍
-```
